@@ -10,6 +10,16 @@
     </p>
 </header>
 
+@section Head {
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous" />
+}
+
+@* Mappa con tutte le tracce della zona: serve JavaScript, quindi si vede solo con la classe .js (niente spostamenti) *@
+<section class="zone-map" aria-labelledby="mappa-zona">
+    <h2 id="mappa-zona" class="visually-hidden">Mappa delle escursioni @Model.TagName</h2>
+    <div id="zone-map" class="map-box" role="region" aria-label="Mappa delle mie escursioni @Model.TagName: tocca una traccia per aprire la scheda"></div>
+</section>
+
 @if (Model.Guida != null)
 {
     <section class="section prose zone-guide">
@@ -92,4 +102,7 @@
 
 @section Scripts {
     <script src="~/js/zone-filters.js" asp-append-version="true" defer></script>
+    <script type="application/json" id="zone-map-data">@Html.Raw(Model.MappaJson.Replace("</", "<\\/"))</script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous" defer></script>
+    <script src="~/js/zone-map.js" asp-append-version="true" defer></script>
 }

@@ -3272,6 +3272,18 @@ a.eyebrow:hover {
     display: flex;
 }
 
+/* Mappa della zona: serve JavaScript, quindi lo spazio si riserva solo con la classe .js */
+.zone-map {
+    display: none;
+    margin-block: 0 1.5rem;
+    /* I livelli di Leaflet hanno z-index alti: restano sotto l'intestazione fissa */
+    isolation: isolate;
+}
+
+.js .zone-map {
+    display: block;
+}
+
 /* Bersagli tattili di almeno 24px (WCAG 2.2): briciole di pane e social nel footer */
 .breadcrumb a,
 .footer-social a {

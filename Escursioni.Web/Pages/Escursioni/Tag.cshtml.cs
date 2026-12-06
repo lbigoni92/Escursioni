@@ -29,6 +29,8 @@ public class TagModel : PageModel
     public string TagDescription { get; set; } = "";
     public List<Hike> Escursioni { get; set; } = new();
     public List<(string Tag, int Count)> AltreZone { get; set; } = new();
+    /// <summary>Tracce semplificate delle escursioni della zona per la mappa: titolo, link, km, dislivello, punti.</summary>
+    public string MappaJson { get; set; } = "[]";
 
     public async Task<IActionResult> OnGet()
     {
@@ -41,6 +43,16 @@ public class TagModel : PageModel
         Escursioni = await _repo.GetByTagAsync(tag);
         AltreZone = (await _repo.GetTagSummaryAsync()).Where(z => z.Tag != tag).ToList();
         ViewData["CurrentZone"] = tag;
+        MappaJson = System.Text.Json.JsonSerializer.Serialize(Escursioni
+            .Select(h => new
+            {
+                t = HikeDisplay.Title(h),
+                u = $"/escursioni/{h.Slug}",
+                k = h.DistanzaKm,
+                d = h.DislivelloM,
+                p = TrackSimplifier.Load(_env.WebRootPath, h.WikilocId)
+            })
+            .Where(x => x.p.Length > 1));
 
         var baseUrl = (_config["Site:BaseUrl"] ?? "https://escursionilucabigoni.it").TrimEnd('/');
         var canonical = $"{baseUrl}/escursioni/zona/{Slug}";
