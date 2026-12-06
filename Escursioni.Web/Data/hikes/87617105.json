@@ -1,11 +1,11 @@
 {
   "wikiloc_id": 87617105,
   "titolo": "Careggine - Col di Favilla - Isola santa - Rifugio Robbio",
-  "titolo_seo": "Paesi fantasma da Careggine a Isola Santa",
-  "meta_descrizione": "Traversata di 13,9 km e +529 m da Careggine al Col di Favilla, a Isola Santa e al Rifugio Robbio, per tre paesi abbandonati. Uno dei giri più belli fatti.",
+  "titolo_seo": "Anello dei paesi fantasma da Isola Santa",
+  "meta_descrizione": "Anello di 13,9 km e +529 m da Isola Santa a Col di Favilla, al Puntato e al Robbio, tra paesi abbandonati della Garfagnana. Uno dei giri più belli fatti.",
   "tag": "Garfagnana",
   "descrizione": "Uno dei percorsi più belli mai fatti siamo partiti da Careggine (abbiamo parcheggiato al parcheggio di un ristorante c'è poco posto) Il percorso passa da 3 paesi fantasma in uno di essi c'era una chiesina che normalmente è visitabile mas sfortuna vuole che quando ci sono passato era chiusa per restauro. Molto bellina è Col di favilla paesino molto caratteristico dove consiglio di fermarsi anche solo per godere un pò di quel posto. Al km 6.6 vi è un bivio segnato male PRENDETE IL SENTIERO SULLA DESTRA quello sulla sinistra (che è in salita è errato) Noi abbiamo pranzato al rifugio Robbio dove siamo stati accolti bene, come in ogni rifugio, si mangia quel che si trova, ma lo consiglio vivamente, fecero anche alternative vegetariane (SU RICHIESTA). la strada per il ritorno è semplice e si passa per una ex Cava abbandonata Tempo stimato 5 ore + una per il pranzo. Ci vuole un minimo d'allenamento, non lo consiglio a chi è alle uno che stà sempre sul divano! Non ci sono fontane, almeno non ne ricordo, portatevi l'acqua e usate le scarpe adeguate! Mi raccomando. Per il resto lasciate un commento e buon trek!",
-  "descrizione_html": "<p>Un percorso di 13,9 km, solo andata, da <strong>Careggine</strong> a <strong>Isola Santa</strong> attraverso tre paesi fantasma: uno dei giri più belli che abbia mai fatto. Circa 5 ore, più una per il pranzo.</p>\n<h3>I paesi fantasma</h3>\n<p>Uno dei paesi ha una chiesina normalmente visitabile, che quando ci sono passato era chiusa per restauro. Molto bello Col di Favilla: consiglio di fermarsi anche solo per goderselo un po'.</p>\n<h3>Il bivio del km 6,6</h3>\n<p>Al km 6,6 c'è un bivio segnato male: <strong>prendi il sentiero a destra</strong>, quello a sinistra in salita è sbagliato.</p>\n<h3>Il Rifugio Robbio e il ritorno</h3>\n<p>Abbiamo pranzato al Rifugio Robbio, dove siamo stati accolti bene: si mangia quel che c'è, con alternative vegetariane su richiesta. Il ritorno è semplice e passa da una ex cava abbandonata. Non ci sono fontane: porta acqua e scarpe adatte. Serve un minimo di allenamento.</p>",
+  "descrizione_html": "<p>Un anello di 13,9 km da <strong>Isola Santa</strong>, frazione di Careggine, che sale a <strong>Col di Favilla</strong>, passa dall'alpeggio del <strong>Puntato</strong> e torna al lago: uno dei giri più belli che abbia mai fatto, tra paesi rimasti senza abitanti. Circa 4 ore e mezza di cammino, più la sosta per il pranzo.</p>\n<h3>I paesi fantasma</h3>\n<p>Uno dei paesi ha una chiesina normalmente visitabile, che quando ci sono passato era chiusa per restauro. Molto bello Col di Favilla: consiglio di fermarsi anche solo per goderselo un po'.</p>\n<h3>Il bivio del km 6,6</h3>\n<p>Al km 6,6 c'è un bivio segnato male: <strong>prendi il sentiero a destra</strong>, quello a sinistra in salita è sbagliato.</p>\n<h3>Il Rifugio Robbio e il ritorno</h3>\n<p>Abbiamo pranzato al Rifugio Robbio, dove siamo stati accolti bene: si mangia quel che c'è, con alternative vegetariane su richiesta. Il ritorno verso Isola Santa è semplice e passa dalla ex cava di Gufonaglia. Non ci sono fontane: porta acqua e scarpe adatte. Serve un minimo di allenamento.</p>",
   "attivita": "Tutte le Attività e Paesi",
   "distanza_km": 13.94,
   "dislivello_m": 529,
@@ -17,7 +17,7 @@
   "tempo_mov_hhmm": "4:33",
   "coordinate_count": 3640,
   "difficolta": "Medio",
-  "tipo_giro": "Solo andata",
+  "tipo_giro": "Anello",
   "superficie": null,
   "regione": "Italia",
   "provincia": "Toscana",
@@ -34,7 +34,7 @@
   "sha256_payload": "c00207bb382cbd10d9aa82f51bc0541520085d252455335dd19a9add65ad912f",
   "created_at": "2025-11-15T00:00:00",
   "updated_at": "2026-11-09T16:00:00",
-  "come_arrivare": "<p>Si parte da <strong>Careggine</strong> (LU): io ho parcheggiato da un ristorante, dove c'è poco posto. L'arrivo è a Isola Santa: serve una seconda auto. Il punto di partenza è nelle coordinate qui sotto.</p>",
+  "come_arrivare": "<p>Si parte da <strong>Isola Santa</strong> (Careggine, LU), sulla provinciale tra Castelnuovo di Garfagnana e Arni: c'è uno spiazzo per parcheggiare prima delle scale che scendono al lago. Il giro è ad anello, quindi basta un'auto. Il punto di partenza è nelle coordinate qui sotto.</p>",
   "descrizione_rivista": true,
   "media": [
     {
@@ -44,7 +44,8 @@
       "larghezza": null,
       "altezza": null,
       "sha256": null,
-      "filesize_bytes": null
+      "filesize_bytes": null,
+      "alt": "Lago calmo che riflette un borgo di case in pietra e una casa bianca"
     }
   ],
   "cenno_storico": "Sulla riva del lago di Isola Santa c'è la chiesa di San Jacopo, che risale al XIII secolo ed è oggi sconsacrata.",
@@ -52,6 +53,10 @@
     {
       "titolo": "Isola Santa, cosa vedere – Finestre sull'Arte",
       "url": "https://www.finestresullarte.info/viaggi/isola-santa-cosa-vedere-borgo-garfagnana"
+    },
+    {
+      "titolo": "Anello Isola Santa – Col di Favilla – Puntato – Il Robbio – Escursioni Apuane",
+      "url": "https://www.escursioniapuane.com/itinerari/itinerario.aspx?Id_Itinerario=195"
     }
   ],
   "data_esatta": true
