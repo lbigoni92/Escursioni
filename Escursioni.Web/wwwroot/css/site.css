@@ -3300,3 +3300,16 @@ a.eyebrow:hover {
     background: #2f7fd1;
     box-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
 }
+
+/* Riquadro di avviso nei testi (es. sicurezza sulla neve) */
+.prose .avviso {
+    margin-block: 1.25rem;
+    padding: 0.9rem 1rem;
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    background: var(--accent-soft);
+}
+
+.prose .avviso p {
+    margin-block: 0.4rem;
+}
