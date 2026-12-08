@@ -13,20 +13,21 @@ Ultimo aggiornamento: 2026-12-08.
 - [R5-2026-11](rilasci/R5-2026-11.md) – 22 novembre 2026
 - [R6-2026-11](rilasci/R6-2026-11.md) – 23 novembre 2026
 - [R7-2026-11](rilasci/R7-2026-11.md) – 26 novembre 2026
+- [R8-2026-12](rilasci/R8-2026-12.md) – 8 dicembre 2026
 
 ## Contenuti nel tempo
 
-| Metrica | 2026-11-03 `master` | 2026-11-03 `dev` | 2026-11-16 `master` | 2026-11-16 `master` | 2026-11-17 `master` | 2026-11-17 `master` | 2026-11-18 `master` | 2026-11-18 `master` | 2026-11-22 `master` | 2026-11-22 `master` | 2026-11-23 `master` | 2026-11-23 `master` | 2026-11-26 `master` | 2026-11-26 `master` |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Schede con una propria pagina | 278 | 254 | 256 | 278 | 256 | 256 | 256 | 256 | 256 | 256 | 256 | 256 | 256 | 256 |
-| Uscite unite come varianti | 0 | 24 | 24 | 0 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 |
-| Schede riscritte | 0 | 254 | 256 | 0 | 256 | 256 | 256 | 256 | 256 | 256 | 256 | 256 | 256 | 256 |
-| Schede con cenno storico | 0 | 129 | 231 | 0 | 231 | 231 | 230 | 231 | 230 | 230 | 230 | 230 | 230 | 230 |
-| Fonti citate | 0 | 151 | 301 | 0 | 301 | 301 | 298 | 301 | 298 | 298 | 298 | 298 | 298 | 298 |
-| Pagine luogo | 0 | 1 | 263 | 0 | 530 | 263 | 530 | 530 | 530 | 530 | 530 | 530 | 530 | 530 |
-| Redirect manuali | 2 | 4 | 4 | 2 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
-| Parole per scheda (mediana) | 320.5 | 179.0 | 195.0 | 320.5 | 195.0 | 195.0 | 195.0 | 195.0 | 195.0 | 195.0 | 195.0 | 195.0 | 195.0 | 195.0 |
-| Schede sotto le 100 parole | 0 | 30 | 9 | 0 | 9 | 9 | 10 | 9 | 10 | 10 | 10 | 10 | 10 | 10 |
+| Metrica | 2026-11-03 `master` | 2026-11-03 `dev` | 2026-11-16 `master` | 2026-11-16 `master` | 2026-11-17 `master` | 2026-11-17 `master` | 2026-11-18 `master` | 2026-11-18 `master` | 2026-11-22 `master` | 2026-11-22 `master` | 2026-11-23 `master` | 2026-11-23 `master` | 2026-11-26 `master` | 2026-11-26 `master` | 2026-12-08 `master` | 2026-12-08 `master` |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Schede con una propria pagina | 278 | 254 | 256 | 278 | 256 | 256 | 256 | 256 | 256 | 256 | 256 | 256 | 256 | 256 | 256 | 256 |
+| Uscite unite come varianti | 0 | 24 | 24 | 0 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 |
+| Schede riscritte | 0 | 254 | 256 | 0 | 256 | 256 | 256 | 256 | 256 | 256 | 256 | 256 | 256 | 256 | 256 | 256 |
+| Schede con cenno storico | 0 | 129 | 231 | 0 | 231 | 231 | 230 | 231 | 230 | 230 | 230 | 230 | 230 | 230 | 230 | 230 |
+| Fonti citate | 0 | 151 | 301 | 0 | 301 | 301 | 298 | 301 | 298 | 298 | 298 | 298 | 298 | 298 | 299 | 298 |
+| Pagine luogo | 0 | 1 | 263 | 0 | 530 | 263 | 530 | 530 | 530 | 530 | 530 | 530 | 530 | 530 | 530 | 530 |
+| Redirect manuali | 2 | 4 | 4 | 2 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
+| Parole per scheda (mediana) | 320.5 | 179.0 | 195.0 | 320.5 | 195.0 | 195.0 | 195.0 | 195.0 | 195.0 | 195.0 | 195.0 | 195.0 | 195.0 | 195.0 | 195.0 | 195.0 |
+| Schede sotto le 100 parole | 0 | 30 | 9 | 0 | 9 | 9 | 10 | 9 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 |
 
 ## Motori di ricerca nel tempo
 
@@ -158,7 +159,7 @@ Posizione media tra 4 e 20 e almeno 3 impressioni: un titolo o un testo migliore
 | sestola lago della ninfa distanza | 3 | 0 | 10.7 |
 | monte pelato livorno | 3 | 0 | 11.0 |
 | passo della focolaccia | 3 | 0 | 12.0 |
-| cascate del dardagna attrazione turistica sp del cavone, 40042 lizzano in 
+| cascate del dardagna attrazione turistica sp del cavone, 40042 lizzano in 
 belvedere bo | 3 | 0 | 13.0 |
 | baita verde | 3 | 0 | 13.3 |
 | cascate in toscana dove fare il bagno | 3 | 0 | 16.3 |
