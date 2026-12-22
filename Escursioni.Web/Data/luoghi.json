@@ -3206,6 +3206,15 @@
       "parco": ""
     },
     {
+      "osm": "node/1213636389",
+      "tipo": "vetta",
+      "nome": "M\u00F6nchsberg Nord",
+      "quota_m": 494,
+      "lat": 47.802066,
+      "lon": 13.036695,
+      "parco": ""
+    },
+    {
       "osm": "node/3042008940",
       "tipo": "vetta",
       "nome": "Poggio della Marruca",
@@ -3230,15 +3239,6 @@
       "quota_m": 487,
       "lat": 43.490409,
       "lon": 10.596236,
-      "parco": ""
-    },
-    {
-      "osm": "node/1213636389",
-      "tipo": "vetta",
-      "nome": "M\u00F6nchsberg Nord",
-      "quota_m": 494,
-      "lat": 47.802066,
-      "lon": 13.036695,
       "parco": ""
     },
     {
